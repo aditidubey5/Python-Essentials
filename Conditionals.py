@@ -67,3 +67,10 @@ for i in range(1, 11):
 #Count digits
 n = str(input("Enter a number:"))
 print("Length:", len(n))
+
+#Fibonacci
+n = int(input("Enter a number:"))
+a, b = 0,1
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a+b
