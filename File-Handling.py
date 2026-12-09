@@ -95,3 +95,32 @@ fa = open("student_grades.txt", "a")
 fa.write("ID: 6, Name: Sia Sharma, Stream: Science, Grade: A+\n")
 print("Pointer at:", fa.tell())
 fa.close()
+
+#Write a Python program to perform file handling operations.
+#1. Accept the names and marks of 5 students from the user.
+#2. Store the details in a file named students.txt.
+#3. Read the file and display all student records.
+#4. Calculate and display the average marks.
+#5. Display the name of the student who scored the highest marks.
+f = open("students.txt", "w")
+m=[]
+for i in range(5):
+    name = input(f"Enter name of student{i+1}: ")
+    marks = int(input(f"Enter marks for {name}: "))
+    m.append(marks)
+    f.write(f"{name}: {marks}\n")
+f.close()
+fr = open("students.txt", "r")
+print(fr.readlines())
+fr.close()
+sum1 = sum(m)
+avg = sum1/5
+print("Average:", avg)
+mx = max(m)
+print(mx)
+f1 = open("students.txt", "r")
+for line in f1:
+    name, marks = line.split(":")
+    if int(marks.strip()) == mx:
+        print("Student:", name)
+f1.close()
