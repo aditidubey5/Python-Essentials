@@ -50,3 +50,12 @@ def calc(x, y):
 s, p = calc(5, 10)
 print("Sum:", s)
 print("Product:", p)
+
+def arm(n):
+    if n<0:
+        return False
+    digits = str(n)
+    l = len(digits)
+    total = sum(int(digit)**l for digit in digits)
+    return total==n
+print(arm(153))
