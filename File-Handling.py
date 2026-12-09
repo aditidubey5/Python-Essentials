@@ -124,3 +124,35 @@ for line in f1:
     if int(marks.strip()) == mx:
         print("Student:", name)
 f1.close()
+
+#Write a Python program to maintain employee salary records using a file named employee.txt.
+#1. Accept the name and salary of 5 employees and store them in the file.
+#2. Read the file and display all employee records.
+#3. Find and display the employee receiving the highest salary.
+#4. Calculate the average salary.
+#5. Append a new employee record to the existing file without deleting previous records.
+
+f = open("employee.txt", "w")
+sal = []
+for i in range(5):
+    name = input(f"Enter name of employee{i+1}: ")
+    salary = int(input(f"Enter salary of {name}: "))
+    sal.append(salary)
+    f.write(f"{name}: {salary}\n")
+f.close()
+
+fr = open("employee.txt", "r")
+print(fr.read())
+fr.seek(0)
+ms = max(sal)
+for line in fr:
+    name, salary = line.split(":")
+    if int(salary.strip())==ms:
+        print("Employee:", name)
+fr.close()
+s = sum(sal)
+avg = s/5
+print("Average salary:", avg)
+fa = open("employee.txt", "a")
+fa.write("f: 400\n")
+fa.close()
