@@ -93,3 +93,9 @@ def fac(n):
         if n%i==0:
             print(i, end=" ")
 fac(n)
+
+#Reverse
+def rev(n):
+    return int(str(n)[::-1])
+print("Reverse:", rev(n))
+
