@@ -8,7 +8,7 @@ r2 =random.sample(range(1,11), 5)
 print(r2)
 
 #2.	Create a 1D array by reading elements from user
-"""import numpy as np
+import numpy as np
 ar1 = list(map(int, input("Enter elements:").split()))
 print(ar1)
 
@@ -66,7 +66,7 @@ print(s)
 print(np.sort(s, axis=0))
 print(np.sort(s, axis=1))
 print(np.sort(s, axis=None))
-"""
+
 #10.	Apply NumPy to perform following operations on the 2D arrays
 import numpy as np
 d = np.array([[3, 6, 10],
@@ -86,3 +86,25 @@ print("Inverse of d:", np.linalg.pinv(d))
 #e.	Multiply 2D array by scalar
 print("Multiplying c:", np.multiply(c, 5))
 print("Multiplying d:", np.multiply(d, 5))
+
+#Write a Python program using NumPy to create a 2-D array of size 3 × 3.
+
+#Perform the following operations:
+#1. Display the array.
+#2. Display the sum of all elements.
+#3. Find the sum of each row and each column.
+#4. Find the maximum and minimum elements.
+#5. Display the transpose of the array.
+#6. Multiply every element of the array by 2.
+
+import numpy as np
+ar = np.random.randint(1, 19, size=3*3).reshape(3, 3)
+ar = np.array(ar)
+print(ar)
+print("Sum:", ar.sum())
+print("Sum of rows:", ar.sum(axis=1))
+print("Sum of coloumns:", ar.sum(axis=0))
+print("Max:", ar.max())
+print("Min:", ar.min())
+print("Transpose:", ar.transpose())
+print("Multipley:", np.multiply(ar, 2))
