@@ -73,3 +73,16 @@ def alp(n):
         print()
 alp(4)
 
+#prime number:
+n = int(input("Enter a number:"))
+def prime(n):
+    if n<=1:
+        print("Not prime.")
+    else:
+        for i in range(2, n):
+            if n%i==0:
+                print("Not prime.")
+                break
+        else:
+            print("Prime number.")
+prime(n)
