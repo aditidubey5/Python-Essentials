@@ -1,5 +1,5 @@
 #Define a function ExtractEven(List) to return all even number from a list. Example l1[1,2,3,4,5,6] method should return [2,4,6].
-l = [1,2,3,4,5,6,8]
+"""l = [1,2,3,4,5,6,8]
 def even(l):
     for i in l:
         if i%2==0:
@@ -48,3 +48,28 @@ def fib(n):
 n=5
 for i in range(n):
     print(fib(i), end=" ")    
+"""
+#pattern : star pyramid
+def star(n):
+    for i in range(n):
+        for j in range(n-i):
+            print(" ", end="")
+
+        for k in range(1, 2*i):
+            print("*", end="")
+        print()
+
+star(4)
+
+#pattern : letter pyramid
+def alp(n):
+    alph = 65
+    for i in range(n):
+        print(" " * (n-i), end=" ")
+        for j in range(i+1):
+            print(chr(alph), end=" ")
+            alph+=1
+        alph = 65
+        print()
+alp(4)
+
