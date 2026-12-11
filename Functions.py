@@ -82,3 +82,14 @@ if c==len(s2):
     print("It is an anagram.")
 else:
     print("It is not an anagram.")
+
+#asks the user her/his birthday (in the format YYYYMMDD, or YYYYDDMM, or MMDDYYYY – actually, the order of the digits doesn't matter)
+#outputs the Digit of Life for the date.
+date = input("Enter your birthday as YYYYMMDD, or YYYYDDMM, or MMDDYYYY: ")
+while len(date) > 1:
+    total = 0
+    for i in date:
+        total += int(i)
+    date = str(total)
+
+print(date)
