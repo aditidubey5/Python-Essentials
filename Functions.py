@@ -67,3 +67,18 @@ if st.lower() == st[::-1].lower():
     print("It is a palindrome.")
 else:
     print("It is not a palindrome.")
+
+#Anagram
+#asks the user for two separate texts;
+#checks whether, the entered texts are anagrams and prints the result.
+
+s1 = input("Enter string 1: ")
+s2 = input("Enter strong 2: ")
+c=0
+for i in s1.lower().strip():
+    if i in s2.lower().strip():
+        c+=1
+if c==len(s2):
+    print("It is an anagram.")
+else:
+    print("It is not an anagram.")
