@@ -73,7 +73,7 @@ else:
 #checks whether, the entered texts are anagrams and prints the result.
 
 s1 = input("Enter string 1: ")
-s2 = input("Enter strong 2: ")
+s2 = input("Enter string 2: ")
 c=0
 for i in s1.lower().strip():
     if i in s2.lower().strip():
