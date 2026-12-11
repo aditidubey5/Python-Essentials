@@ -59,3 +59,11 @@ def arm(n):
     total = sum(int(digit)**l for digit in digits)
     return total==n
 print(arm(153))
+
+
+#Palindrome
+st = input("Enter a string: ")
+if st.lower() == st[::-1].lower():
+    print("It is a palindrome.")
+else:
+    print("It is not a palindrome.")
