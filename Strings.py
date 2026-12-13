@@ -29,5 +29,17 @@ while len(date) > 1:
     for i in date:
         total += int(i)
     date = str(total)
-
 print(date)
+
+#Find a Word
+#are the characters comprising the first string hidden inside the second string?
+c1 = input("Enter string: ")
+c2 = input("Enter string 2: ")
+count=0
+for i in c1:
+    if i in c2:
+        count+=1
+if count==len(c1):
+    print("Yes")
+else:
+    print("No")
