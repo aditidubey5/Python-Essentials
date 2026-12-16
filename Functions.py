@@ -60,36 +60,22 @@ def arm(n):
     return total==n
 print(arm(153))
 
+#EXCEPTIONS
+#accept three arguments: a prompt, a low acceptable limit, and a high acceptable limit;
+#if the user enters a string that is not an integer value, the function should emit the message 
+#Error: wrong input, and ask the user to input the value again;
+#if the user enters a number which falls outside the specified range, the function should 
+#emit the message Error: the value is not within permitted range (min..max) and ask the user to input the value again;
+#if the input value is valid, return it as a result.
 
-#Palindrome
-st = input("Enter a string: ")
-if st.lower() == st[::-1].lower():
-    print("It is a palindrome.")
-else:
-    print("It is not a palindrome.")
-
-#Anagram
-#asks the user for two separate texts;
-#checks whether, the entered texts are anagrams and prints the result.
-
-s1 = input("Enter string 1: ")
-s2 = input("Enter string 2: ")
-c=0
-for i in s1.lower().strip():
-    if i in s2.lower().strip():
-        c+=1
-if c==len(s2):
-    print("It is an anagram.")
-else:
-    print("It is not an anagram.")
-
-#asks the user her/his birthday (in the format YYYYMMDD, or YYYYDDMM, or MMDDYYYY – actually, the order of the digits doesn't matter)
-#outputs the Digit of Life for the date.
-date = input("Enter your birthday as YYYYMMDD, or YYYYDDMM, or MMDDYYYY: ")
-while len(date) > 1:
-    total = 0
-    for i in date:
-        total += int(i)
-    date = str(total)
-
-print(date)
+def num(prompt, low, high):
+    while True:
+       try:
+           val = int(input(prompt))
+           if val>=low and val<=high:
+               return val
+           print(f"Error: not within range {low} and {high}")
+       except ValueError:
+           print("Error: wrong input")
+v = num("Enter a number from -10 to 10: ", -10, 10)
+print("The number is: ", v)
