@@ -40,26 +40,35 @@ class QueueError(IndexError):
 
 class Queue:
     def __init__(self):
-        self.__queue = []
+        self._queue = []     #single underscore means it's for internal use but child can access it.
 
     def put(self, val):
-        self.__queue.append(val)
+        self._queue.append(val)
 
     def get(self):
-        if len(self.__queue) > 0:
-            val = self.__queue[0]
-            del self.__queue[0]
+        if len(self._queue) > 0:
+            val = self._queue[0]
+            del self._queue[0]
             return val
         else:
             raise QueueError
 
+class SuperQueue(Queue):
+    def isEmpty(self):
+        if len(self._queue)==0:
+            return True
+        else:
+            return False
 
-que = Queue()
+que = SuperQueue(Queue)
 que.put(1)
 que.put(2)
 que.put(3)
-try:
-    for i in range(4):
-        print(que.get())
-except QueueError:     #specifically catches queue error
-    print("Queue Error")
+#try:
+for i in range(4):
+        if not que.isEmpty():
+            print(que.get())
+        else:
+            print("Queue empty")
+#except QueueError:     #specifically catches queue error
+#    print("Queue Error")
