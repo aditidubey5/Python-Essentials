@@ -10,6 +10,8 @@ class Stack:
         del self.__stk[-1]
         return val
 
+#counting elements
+#inheritance
 class CountingStack(Stack):
     def __init__(self):
         Stack.__init__(self)
