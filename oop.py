@@ -72,3 +72,17 @@ for i in range(4):
             print("Queue empty")
 #except QueueError:     #specifically catches queue error
 #    print("Queue Error")
+
+#Difference between class variable and instance variables
+class ExampleClass:
+    varia = 1     #class variable
+    def __init__(self, val):
+        ExampleClass.varia = val
+
+
+print(ExampleClass.__dict__)     #gives varia: 1
+example_object = ExampleClass(2)
+
+print(ExampleClass.__dict__)     #gives varia: 2
+print(example_object.__dict__)   #gives {} empty dictionary since an instance variable was never defined.
+    
