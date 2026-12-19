@@ -1,0 +1,57 @@
+#Instance Variable:
+
+class ExampleClass:
+    def __init__(self, val = 1):
+        self.first = val
+
+    def set_second(self, val):
+        self.second = val
+
+
+example_object_1 = ExampleClass()
+example_object_2 = ExampleClass(2)
+
+example_object_2.set_second(3)
+
+example_object_3 = ExampleClass(4)
+example_object_3.third = 5
+
+print(example_object_1.__dict__)
+print(example_object_2.__dict__)
+print(example_object_3.__dict__)
+
+print("\n")
+
+#Class variable
+#aren't shown in an object's __dict__
+#always presents the same value in all class instances
+class ExampleClass:
+    counter = 0
+    def __init__(self, val = 1):
+        self.__first = val
+        ExampleClass.counter += 1
+
+
+example_object_1 = ExampleClass()
+example_object_2 = ExampleClass(2)
+example_object_3 = ExampleClass(4)
+
+print(example_object_1.__dict__, example_object_1.counter)
+print(example_object_2.__dict__, example_object_2.counter)
+print(example_object_3.__dict__, example_object_3.counter)
+
+print("\n")
+
+#Difference between class variable and instance variables
+class ExampleClass:
+    varia = 1     #class variable
+    def __init__(self, val):
+        ExampleClass.varia = val    #in case of self.varia(instance variable):
+#o/p will be: varia: 1, varia: 1, varia: 2 respectively.
+
+
+print(ExampleClass.__dict__)     #gives varia: 1
+example_object = ExampleClass(2)
+
+print(ExampleClass.__dict__)     #gives varia: 2
+print(example_object.__dict__)   #gives {} empty dictionary since an instance variable was never defined.
