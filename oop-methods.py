@@ -116,4 +116,12 @@ except WeekDayError:
     print("Sorry, I can't serve your request.")
 
 print("\n")
-    
+
+
+#Plane
+
+class Point:
+
+    def __init__(self, x=0, y=0):
+        self.__x = x
+        self.__y = y
