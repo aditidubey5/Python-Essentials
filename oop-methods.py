@@ -74,7 +74,7 @@ class Timer:
 
 timer = Timer(23, 59, 59)
 print(timer)
-timer.next_second()
+timer.next()
 print(timer)
-timer.prev_second()
+timer.prev()
 print(timer)
