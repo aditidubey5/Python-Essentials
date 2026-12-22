@@ -15,3 +15,16 @@ class Sample:
  
 obj = Sample()
 obj.myself()
+
+class Snake:
+    pass
+ 
+ 
+class Python(Snake):
+    pass
+ 
+ 
+print(Python.__name__, 'is a', Snake.__name__)
+print(Python.__bases__[0].__name__, 'can be', Python.__name__)   #name of the first parent class
+#__bases__ is a built-in tuple containing parent classes
+#can only be used on classes not instances. 
