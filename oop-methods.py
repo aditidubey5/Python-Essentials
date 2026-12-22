@@ -44,7 +44,7 @@ class Timer:
         self.__min = min
         self.__hrs = hrs
 
-    def __str__(self):
+    def __str__(self):     #__str__ must always return a string. using print will give TypeError
         return two(self.__sec) + ":" + \
                two(self.__min) + ":" + \
                two(self.__hrs) 
@@ -78,3 +78,6 @@ timer.next()
 print(timer)
 timer.prev()
 print(timer)
+
+print("\n")
+
