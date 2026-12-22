@@ -161,3 +161,6 @@ class Triangle:
         s2 = self.__v2.distance_from_point(self.__v3)
         s3 = self.__v3.distance_from_point(self.__v1)
         return s1 + s2 + s3
+
+triangle = Triangle(Point(0, 0), Point(1, 0), Point(0, 1))
+print(triangle.perimeter())
