@@ -144,3 +144,20 @@ point1 = Point(0, 0)
 point2 = Point(1, 1)
 print(point1.distance_from_point(point2))
 print(point2.distance_from_xy(2, 0))
+
+print("\n")
+
+#Triangle
+
+class Triangle:
+
+    def __init__(self, v1, v2, v3):
+        self.__v1 = v1     #v1, v2, v3 are point objs not side lengths
+        self.__v2 = v2
+        self.__v3  =v3
+
+    def perimeter(self):
+        s1 = self.__v1.distance_from_point(self.__v2)
+        s2 = self.__v2.distance_from_point(self.__v3)
+        s3 = self.__v3.distance_from_point(self.__v1)
+        return s1 + s2 + s3
