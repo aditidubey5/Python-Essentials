@@ -2,3 +2,23 @@
 l = ["Milk", "Eggs", "Bread"]
 l.append("Tomatoes")
 print(l)
+
+#Given the list of scores [88, 92, 75, 100, 89], sort them in ascending order.
+scores = [88, 92, 75, 100, 89]
+scores.sort()
+print(scores)
+
+#Identify the most expensive product in a list.
+prices = [299, 159, 499, 120, 349]
+m = max(prices)
+print(m)
+
+#Count how often words appear in a sentence using a dictionary.
+words = "Python is great and Python is fun"
+freq = {}
+for s in words.split():
+    if s in freq:
+        freq[s]+=1
+    else:
+        freq[s]=1
+print(freq)
