@@ -3,7 +3,7 @@ l = ["Milk", "Eggs", "Bread"]
 l.append("Tomatoes")
 print(l)
 
-#Given the list of scores [88, 92, 75, 100, 89], sort them in ascending order.
+#how to sort a list.
 scores = [88, 92, 75, 100, 89]
 scores.sort()
 print(scores)
