@@ -49,3 +49,11 @@ else:
 email = "example23@gmail.com"
 domain = email.split("@")[1]
 print(domain)
+
+#Count how many times a specific word appears in customer reviews.
+rev = "The quality of the product is great. quality is so good. love the quality"
+count = 0
+for i in rev.split():
+    if i.lower() == "quality":
+        count+=1
+print("Count:", count)
