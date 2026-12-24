@@ -29,6 +29,9 @@ students = {"Sarah" : "A",
             "Steve" : "C"}
 print(students["Sarah"])
 
+#Use sets to find common elements between two groups.
 python = {"Alice", "Rose", "David", "Alexis"}
 java = {"Moira", "Dwight", "Angela", "Alice", "David"}
 print(python.intersection(java))
+
+#Use a set to find unique words in a text.
