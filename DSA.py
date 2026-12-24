@@ -35,3 +35,7 @@ java = {"Moira", "Dwight", "Angela", "Alice", "David"}
 print(python.intersection(java))
 
 #Use a set to find unique words in a text.
+text = "Python is amazing and Python is powerful"
+tx = set(text.split())
+print(tx)
+
