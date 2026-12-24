@@ -1,4 +1,5 @@
 #Palindrome
+"""
 st = input("Enter a string: ")
 if st.lower() == st[::-1].lower():
     print("It is a palindrome.")
@@ -43,3 +44,8 @@ if count==len(c1):
     print("Yes")
 else:
     print("No")
+"""
+#Extract the domain name from an email address.
+email = "example23@gmail.com"
+domain = email.split("@")[1]
+print(domain)
