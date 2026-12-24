@@ -22,3 +22,9 @@ for s in words.split():
     else:
         freq[s]=1
 print(freq)
+
+#Store and retrieve student grades using a dictionary.
+students = {"Sarah" : "A",
+            "Manny" : "A+",
+            "Steve" : "C"}
+print(students["Sarah"])
