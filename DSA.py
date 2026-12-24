@@ -28,3 +28,7 @@ students = {"Sarah" : "A",
             "Manny" : "A+",
             "Steve" : "C"}
 print(students["Sarah"])
+
+python = {"Alice", "Rose", "David", "Alexis"}
+java = {"Moira", "Dwight", "Angela", "Alice", "David"}
+print(python.intersection(java))
