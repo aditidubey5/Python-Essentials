@@ -1,5 +1,23 @@
-# Python-Essentials
+# Python Essentials
 
-Foundation exercises for python
-<br>
-Author - Aditi Dubey
+Python practice exercises I wrote while learning the language
+through Cisco Networking Academy courses.
+
+## Topics
+
+- **Basics:** variables, operators, conditionals, strings, functions
+- **Data structures:** lists, tuples, sets, dictionaries
+- **OOP:** classes, methods, variables
+- **File handling**
+- **Libraries:** NumPy, Pandas
+- **Mini projects:** Caesar cipher, Sudoku
+
+## How to run
+
+    pip install numpy pandas
+    cd basics
+    python Variables.py
+
+Open `.ipynb` files in Jupyter or VS Code.
+
+**Author:** Aditi Dubey
