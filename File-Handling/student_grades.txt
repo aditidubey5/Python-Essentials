@@ -1,0 +1,6 @@
+ID: 1, Name: Alisha Nair, Stream: Science, Grade: A+
+ID: 2, Name: Tanay Bhagat, Stream: Arts, Grade: B+
+ID: 3, Name: Vidhi Kohli, Stream: Commerce, Grade: A-
+ID: 4, Name: Manav Gera, Stream: Arts, Grade: B
+ID: 5, Name: Sahil Patil, Stream: Science, Grade: C+
+ID: 6, Name: Sia Sharma, Stream: Science, Grade: A+
