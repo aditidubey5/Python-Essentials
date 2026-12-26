@@ -2,6 +2,7 @@
 
 Python practice exercises I wrote while learning the language
 through Cisco Networking Academy courses.
+Additionally, solved the Exercises from Kaggle Learn's Pandas course.
 
 ## Topics
 
