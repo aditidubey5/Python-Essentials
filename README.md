@@ -12,6 +12,7 @@ Additionally, solved the Exercises from Kaggle Learn's Pandas course.
 - **File handling**
 - **Libraries:** NumPy, Pandas
 - **Mini projects:** Caesar cipher, Sudoku
+- **Data cleaning:** exercises from Kaggle Learn's Data Cleaning course
 
 ## How to run
 
