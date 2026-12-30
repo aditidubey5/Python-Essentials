@@ -11,6 +11,7 @@ Additionally, solved the Exercises from Kaggle Learn's Pandas course.
 - **OOP:** classes, methods, variables
 - **File handling**
 - **Libraries:** NumPy, Pandas
+- **Pandas:** exercises from Kaggle Learn's Pandas course
 - **Mini projects:** Caesar cipher, Sudoku
 - **Data cleaning:** exercises from Kaggle Learn's Data Cleaning course
 
