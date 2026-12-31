@@ -30,3 +30,9 @@
   Payment Method 2885
   Location 3623
   Transaction Date 301
+
+**What I did:**
+
+- Replaced `ERROR` and `UNKOWN` values with nan.
+- Converted data type of `Transaction Date` to datetime
+- Converted data type of `Quantity`, `Price Per Unit` and `Total Spent` to numeric
