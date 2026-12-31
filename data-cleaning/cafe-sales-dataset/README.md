@@ -14,10 +14,19 @@
 - `Transaction Date` should be a date
 - Invalid entries such as `ERROR` and `UNKOWN`
 - Null values:
-- Item: 333
-- Quantity: 138
-- Price Per Unit: 179
-- Total Spent: 173
-- Payment Method: 2579
-- Location: 3265
-- Transaction Date: 159
+  Item: 333
+  Quantity: 138
+  Price Per Unit: 179
+  Total Spent: 173
+  Payment Method: 2579
+  Location: 3265
+  Transaction Date: 159
+
+- Null values after replacing `ERROR` and `UNKOWN` with nan:
+  Item 625
+  Quantity 308
+  Price Per Unit 369
+  Total Spent 337
+  Payment Method 2885
+  Location 3623
+  Transaction Date 301
