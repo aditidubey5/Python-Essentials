@@ -2,11 +2,22 @@
 
 **Basic Details:**
 
-- The file contains 1000 entries
+- The file contains 10,000 entries
 - There are 8 columns present in the file
 - All columns have the data-type: object
 - Memory used: 625.1+ KB
+- There are no duplicate values
 
 **Problems:**
 
-- The data type of the Transaction column is also object.
+- `Quantity`, `Price Per Unit` and `Total Spent` should be numeric
+- `Transaction Date` should be a date
+- Invalid entries such as `ERROR` and `UNKOWN`
+- Null values:
+- Item: 333
+- Quantity: 138
+- Price Per Unit: 179
+- Total Spent: 173
+- Payment Method: 2579
+- Location: 3265
+- Transaction Date: 159
