@@ -1,7 +1,7 @@
 # Python Essentials
 
 Python practice exercises I wrote while learning the language
-through Cisco Networking Academy courses.
+through Cisco Networking Academy courses and Kaggle Learn courses.
 Additionally, solved the Exercises from Kaggle Learn's Pandas course.
 
 ## Topics
@@ -14,6 +14,7 @@ Additionally, solved the Exercises from Kaggle Learn's Pandas course.
 - **Pandas:** exercises from Kaggle Learn's Pandas course
 - **Mini projects:** Caesar cipher, Sudoku
 - **Data cleaning:** Kaggle course exercises (`data-cleaning/kaggle-exercises/`)
+- **Data visualisation:** line charts, bar charts, heatmaps, scatter plots and distributions with seaborn (Kaggle Learn)
 
 ## Data cleaning project
 
