@@ -12,7 +12,7 @@
 
 - `Quantity`, `Price Per Unit` and `Total Spent` should be numeric
 - `Transaction Date` should be a date
-- Invalid entries such as `ERROR` and `UNKOWN`
+- Invalid entries such as `ERROR` and `UNKNOWN`
 - Null values:
   Item: 333
   Quantity: 138
@@ -22,7 +22,7 @@
   Location: 3265
   Transaction Date: 159
 
-- Null values after replacing `ERROR` and `UNKOWN` with nan:
+- Null values after replacing `ERROR` and `UNKNOWN` with nan:
   Item 625
   Quantity 308
   Price Per Unit 369
@@ -33,6 +33,10 @@
 
 **What I did:**
 
-- Replaced `ERROR` and `UNKOWN` values with nan.
+- Replaced `ERROR` and `UNKNOWN` values with nan.
 - Converted data type of `Transaction Date` to datetime
 - Converted data type of `Quantity`, `Price Per Unit` and `Total Spent` to numeric
+- Found the median price of each product and filled values accordingly
+- Filled `Item`, `Payment Method`, and `Location` with `UNKNOWN`
+- Removed 24 rows with null values that would cause hindrance in analysis
+- Kept rows with missing dates, excluding them only from date-based analysis
