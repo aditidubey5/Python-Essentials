@@ -26,6 +26,7 @@ class LinkedList:
             self.tail = new_node
 
         self.length += 1
+        return True
 
     def pop(self):
         if self.length == 0:
@@ -51,8 +52,8 @@ class LinkedList:
         else:
             new_node.next = self.head
             self.head = new_node
-
         self.length += 1
+        return True
 
     def pop_first(self):
         if self.length == 0:
@@ -79,6 +80,20 @@ class LinkedList:
             temp.value = value
             return True
         return False
+
+    def insert(self, index, value):
+        if index<0 or index>self.length:
+            return False
+        if index==0:
+            return self.prepend(value)
+        if index==self.length:
+            return self.append(value)
+        new_node = Node(value)
+        temp = self.get(index-1)
+        new_node.next = temp.next
+        temp.next = new_node
+        self.length += 1
+        return True
     
 my_ll = LinkedList(3)
 my_ll.append(23)
@@ -86,5 +101,8 @@ my_ll.prepend(11)
 my_ll.append(7)
 my_ll.print_list()
 my_ll.set_value(1, 4)
-print("After:")
+print("After setting:")
+my_ll.print_list()
+my_ll.insert(2, 5)
+print("After inserting:")
 my_ll.print_list()
