@@ -71,7 +71,7 @@ class LinkedList:
         temp = self.head
         for _ in range(index):
             temp = temp.next
-        return temp.value
+        return temp
     
     def set_value(self, index, value):
         temp = self.get(index)
@@ -85,9 +85,6 @@ my_ll.append(23)
 my_ll.prepend(11)
 my_ll.append(7)
 my_ll.print_list()
-print(my_ll.get(3))
-print(my_ll.get(1))
-print("Popped:", my_ll.pop_first())
-print("Popped:", my_ll.pop_first())
-print("Popped:", my_ll.pop_first())
-print("Popped:", my_ll.pop_first())
+my_ll.set_value(1, 4)
+print("After:")
+my_ll.print_list()
