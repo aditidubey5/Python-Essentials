@@ -54,7 +54,19 @@ class LinkedList:
 
         self.length += 1
 
+    def pop_first(self):
+        if self.length == 0:
+            return None
+        temp = self.head
+        self.head = self.head.next
+        temp.next = None
+        self.length -= 1
+        if self.length == 0:
+            self.tail = None
+        return temp.value
+    
 my_ll = LinkedList(2)
 my_ll.append(3)
 my_ll.prepend(1)
 my_ll.print_list()
+print("Popped:", my_ll.pop_first())
