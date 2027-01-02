@@ -64,11 +64,21 @@ class LinkedList:
         if self.length == 0:
             self.tail = None
         return temp.value
+
+    def get(self, index):
+        if index<0 or index>=self.length:
+            return None
+        temp = self.head
+        for _ in range(index):
+            temp = temp.next
+        return temp.value
     
 my_ll = LinkedList(2)
 my_ll.append(3)
 my_ll.prepend(1)
 my_ll.print_list()
+print(my_ll.get(3))
+print(my_ll.get(1))
 print("Popped:", my_ll.pop_first())
 print("Popped:", my_ll.pop_first())
 print("Popped:", my_ll.pop_first())
