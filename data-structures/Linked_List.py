@@ -73,9 +73,17 @@ class LinkedList:
             temp = temp.next
         return temp.value
     
-my_ll = LinkedList(2)
-my_ll.append(3)
-my_ll.prepend(1)
+    def set_value(self, index, value):
+        temp = self.get(index)
+        if temp:
+            temp.value = value
+            return True
+        return False
+    
+my_ll = LinkedList(3)
+my_ll.append(23)
+my_ll.prepend(11)
+my_ll.append(7)
 my_ll.print_list()
 print(my_ll.get(3))
 print(my_ll.get(1))
