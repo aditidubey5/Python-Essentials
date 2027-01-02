@@ -10,6 +10,23 @@ class LinkedList:
         self.tail = new_node
         self.length = 1
 
-my_ll = LinkedList(4)
+    def print_list(self):
+        temp = self.head
+        while temp:
+            print(temp.value)
+            temp = temp.next
 
-print(my_ll.head.value)
+    def append(self, value):
+        new_node = Node(value)
+        if self.head is None:
+            self.head = new_node
+            self.tail = new_node
+        else:
+            self.tail.next = new_node
+            self.tail = new_node
+
+        self.length += 1
+
+my_ll = LinkedList(1)
+my_ll.append(2)
+my_ll.print_list()
