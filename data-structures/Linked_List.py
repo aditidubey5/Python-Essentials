@@ -42,9 +42,19 @@ class LinkedList:
             self.tail = None
             self.head = None
         return temp.value
-    
-my_ll = LinkedList(1)
-my_ll.append(2)
-print(my_ll.pop())
-print(my_ll.pop())
-print(my_ll.pop())
+
+    def prepend(self, value):
+        new_node = Node(value)
+        if self.length == 0:
+            self.head = new_node
+            self.tail = new_node
+        else:
+            new_node.next = self.head
+            self.head = new_node
+
+        self.length += 1
+
+my_ll = LinkedList(2)
+my_ll.append(3)
+my_ll.prepend(1)
+my_ll.print_list()
