@@ -41,8 +41,10 @@ class LinkedList:
         if self.length == 0:
             self.tail = None
             self.head = None
-        return temp
+        return temp.value
     
 my_ll = LinkedList(1)
 my_ll.append(2)
-my_ll.print_list()
+print(my_ll.pop())
+print(my_ll.pop())
+print(my_ll.pop())
